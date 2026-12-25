@@ -1,4 +1,4 @@
-require("isomorphic-form-data");
+const FormData = require("form-data");
 const axios = require("axios");
 const { basename } = require("path");
 const isUrl = require("is-url");
